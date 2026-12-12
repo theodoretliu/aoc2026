@@ -1,4 +1,4 @@
-with open('day01.txt', 'r') as f:
+with open("day01.txt", "r") as f:
     x = f.readlines()
 
 nums = [int(y) for y in x]
